@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InteractUp - Student Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2 class="logo">Interact<span>Up</span></h2>
+        <div class="profile">Student Community</div>
+
+        <nav>
+            <a href="#home">Home Lounge</a>
+            <a href="#immersion">Immersion</a>
+            <a href="#events">Event Gallery</a>
+            <a href="#streak">Streak Arena</a>
+            <a href="#circles">Circle Matches</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#committee">National Core Committee</a>
+            <a href="#startup">Startup Launch</a>
+            <a href="#mind">Mind Nutrients</a>
+            <a href="#impact">Impact & Brand</a>
+            <a href="#speaking">AI Public Speaking</a>
+            <a href="#opportunities">Opportunity Radar</a>
+            <a href="#network">Networking Lounge</a>
+            <a href="#linkedin">LinkedIn Management</a>
+        </nav>
+    </aside>
+
+    <main>
+        <header>
+            <h3>Welcome to InteractUp</h3>
+            <button id="profileBtn">My Profile</button>
+        </header>
+
+        <section id="home" class="hero">
+            <div>
+                <p class="tagline">YOUR CAMPUS. YOUR COMMUNITY.</p>
+                <h1>Connect. Learn.<br><span>Grow Together.</span></h1>
+                <p>Discover opportunities, meet students and turn your ideas into impact.</p>
+                <a href="#immersion" class="btn">Explore Community →</a>
+            </div>
+            <div class="hero-art">IU</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat"><h2 id="streakCount">0</h2><p>Day Streak</p></div>
+            <div class="stat"><h2 id="connectionCount">0</h2><p>Connections</p></div>
+            <div class="stat"><h2 id="postCount">0</h2><p>Community Posts</p></div>
+            <div class="stat"><h2>14</h2><p>Growth Spaces</p></div>
+        </section>
+
+        <section id="immersion">
+            <p class="tagline">EXPLORE</p>
+            <h2>Immersion Zone</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Discover Events</h3>
+                    <p>Explore workshops, events and competitions.</p>
+                    <a href="#events">Explore →</a>
+                </article>
+                <article class="card">
+                    <h3>Find Your Circle</h3>
+                    <p>Connect with students who share your interests.</p>
+                    <a href="#circles">Connect →</a>
+                </article>
+                <article class="card">
+                    <h3>Build Something</h3>
+                    <p>Turn your ideas into projects and startups.</p>
+                    <a href="#startup">Get Started →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="events">
+            <p class="tagline">WHAT'S HAPPENING</p>
+            <h2>Event Gallery</h2>
+            <button class="btn" id="addEventBtn">+ Add Event</button>
+            <div class="grid" id="eventList">
+                <article class="card">
+                    <span class="event-label">HACKATHON</span>
+                    <h3>Buildathon Meetup</h3>
+                    <p>Connect, brainstorm and build with innovators.</p>
+                    <button class="outline saveEvent">Save Event</button>
+                </article>
+                <article class="card">
+                    <span class="event-label">WORKSHOP</span>
+                    <h3>Design & Tech Session</h3>
+                    <p>Explore creative thinking and technology.</p>
+                    <button class="outline saveEvent">Save Event</button>
+                </article>
+                <article class="card">
+                    <span class="event-label">COMMUNITY</span>
+                    <h3>Student Connect Day</h3>
+                    <p>Meet students from different colleges.</p>
+                    <button class="outline saveEvent">Save Event</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="grid two-column">
+            <div class="panel" id="streak">
+                <p class="tagline">DAILY GROWTH</p>
+                <h2>Streak Arena</h2>
+                <h1 id="streakDisplay">0</h1>
+                <p>Day streak</p>
+                <button class="btn" id="checkInBtn">Check In Today</button>
+                <p id="checkInMessage"></p>
+            </div>
+
+            <div class="panel" id="announcements">
+                <p class="tagline">STAY UPDATED</p>
+                <h2>Announcements</h2>
+                <div class="announcement">
+                    <h3>Welcome to InteractUp!</h3>
+                    <p>Explore the community and complete your profile.</p>
+                </div>
+                <div class="announcement">
+                    <h3>Share Your Ideas</h3>
+                    <p>Use the networking lounge to start discussions.</p>
+                </div>
+                <div class="announcement">
+                    <h3>Discover Opportunities</h3>
+                    <p>Track internships, hackathons and scholarships.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="circles">
+            <p class="tagline">MEET NEW PEOPLE</p>
+            <h2>Circle Matches</h2>
+            <div class="grid" id="studentList">
+                <article class="card student">
+                    <div class="avatar">A</div>
+                    <h3>Arun Kumar</h3>
+                    <p>Computer Science · Web Development</p>
+                    <button class="outline connectBtn">Connect</button>
+                </article>
+                <article class="card student">
+                    <div class="avatar">P</div>
+                    <h3>Priya S</h3>
+                    <p>Information Technology · UI/UX</p>
+                    <button class="outline connectBtn">Connect</button>
+                </article>
+                <article class="card student">
+                    <div class="avatar">R</div>
+                    <h3>Rahul M</h3>
+                    <p>Electronics · AI & Robotics</p>
+                    <button class="outline connectBtn">Connect</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="committee">
+            <p class="tagline">LEADERSHIP</p>
+            <h2>National Core Committee</h2>
+            <div class="panel">
+                <h3>Lead. Coordinate. Inspire.</h3>
+                <p>Explore committee members, leadership roles and community activities.</p>
+            </div>
+        </section>
+
+        <section id="startup">
+            <p class="tagline">FROM IDEA TO ACTION</p>
+            <h2>Startup Launch</h2>
+            <div class="banner">
+                <div>
+                    <h3>Have an idea worth building?</h3>
+                    <p>Share your startup idea and find potential collaborators.</p>
+                    <button class="btn" id="ideaBtn">Submit Your Idea</button>
+                </div>
+                <div class="banner-symbol">✦</div>
+            </div>
+            <div id="ideaList"></div>
+        </section>
+
+        <section id="mind">
+            <p class="tagline">LEARN EVERY DAY</p>
+            <h2>Mind Nutrients</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Curiosity Prompt</h3>
+                    <p>What everyday problem could be solved with technology?</p>
+                </article>
+                <article class="card">
+                    <h3>Skill Challenge</h3>
+                    <p>Learn one new concept and explain it in your own words.</p>
+                </article>
+                <article class="card">
+                    <h3>Creative Challenge</h3>
+                    <p>Turn one idea into a small prototype or project.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="impact">
+            <p class="tagline">SHOWCASE YOUR JOURNEY</p>
+            <h2>Impact & Brand</h2>
+            <div class="panel">
+                <h3>Your work deserves to be seen.</h3>
+                <p>Showcase your projects, achievements, certificates and contributions.</p>
+                <button class="btn" id="achievementBtn">Add Achievement</button>
+            </div>
+            <div id="achievementList"></div>
+        </section>
+
+        <section id="speaking">
+            <p class="tagline">PRACTISE WITH CONFIDENCE</p>
+            <h2>AI Public Speaking Studio</h2>
+            <div class="panel tool-panel">
+                <div>
+                    <h3>AI Public Speaking Coach</h3>
+                    <p>Practise speaking and review your presentation performance.</p>
+                </div>
+                <a class="btn" href="ai-public-speaking/index.html" target="_blank">Open Speaking Studio ↗</a>
+            </div>
+        </section>
+
+        <section id="opportunities">
+            <p class="tagline">FIND YOUR NEXT STEP</p>
+            <h2>Opportunity Radar</h2>
+            <div class="panel tool-panel">
+                <div>
+                    <h3>Opportunity Radar + Rescue</h3>
+                    <p>Discover and track internships, hackathons and scholarships.</p>
+                </div>
+                <a class="btn" href="https://harshinimurugan200612.github.io/opportunity-radar-final/" target="_blank">Open Opportunity Radar ↗</a>
+            </div>
+        </section>
+
+        <section id="network">
+            <p class="tagline">GROW THROUGH PEOPLE</p>
+            <h2>Virtual Networking Lounge</h2>
+
+            <div class="grid">
+                <article class="card">
+                    <h3>♡ Make Friends</h3>
+                    <p>Connect with students from other colleges.</p>
+                    <button class="outline networkBtn" data-type="friends">Explore Friends</button>
+                </article>
+                <article class="card">
+                    <h3>✧ Share Knowledge</h3>
+                    <p>Discuss technologies, projects and ideas.</p>
+                    <button class="outline networkBtn" data-type="knowledge">Share Knowledge</button>
+                </article>
+                <article class="card">
+                    <h3>♧ Find Teammates</h3>
+                    <p>Build teams for hackathons and competitions.</p>
+                    <button class="outline networkBtn" data-type="teams">Find Teammates</button>
+                </article>
+            </div>
+
+            <div class="panel">
+                <h3 id="networkTitle">Community Discussions</h3>
+                <p id="networkDescription">Share something with the student community.</p>
+                <form id="communityForm">
+                    <input id="communityInput" placeholder="Write your post..." required>
+                    <button class="btn">Post</button>
+                </form>
+                <div id="communityFeed"></div>
+            </div>
+        </section>
+
+        <section id="linkedin">
+            <p class="tagline">BUILD YOUR PROFESSIONAL PRESENCE</p>
+            <h2>LinkedIn Post Management</h2>
+            <div class="panel">
+                <h3>LinkedIn Post Planner</h3>
+                <form id="linkedinForm">
+                    <input id="linkedinTitle" placeholder="Post title (optional)">
+                    <textarea id="linkedinText" rows="5" placeholder="Write your LinkedIn post..." required></textarea>
+                    <button class="btn">Save Draft</button>
+                    <button type="button" class="outline" id="copyPostBtn">Copy Post</button>
+                </form>
+                <div id="draftList"></div>
+                <p class="note">This prototype saves drafts. It does not publish directly to LinkedIn.</p>
+            </div>
+        </section>
+
+        <footer>InteractUp · Connect · Learn · Build · Grow</footer>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
